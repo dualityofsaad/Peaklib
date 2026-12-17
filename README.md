@@ -20,16 +20,6 @@ Launches the test runner in interactive watch mode.
 Builds the app for production to the `build` folder.  
 The build is minified and filenames include hashes. Your app is ready to be deployed.
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back.**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will copy all configuration files and dependencies into your project so you have full control.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments.
-
-## Deploying to GitHub Pages
-
 ### 1. Add `homepage` to `package.json`
 
 For a project page:
