@@ -19,10 +19,3 @@ Launches the test runner in interactive watch mode.
 
 Builds the app for production to the `build` folder.  
 The build is minified and filenames include hashes. Your app is ready to be deployed.
-
-### 1. Add `homepage` to `package.json`
-
-For a project page:
-
-```json
-"homepage": "https://<username>.github.io/<repo-name>"
